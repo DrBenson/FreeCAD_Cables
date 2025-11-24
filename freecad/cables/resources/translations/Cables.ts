@@ -94,8 +94,8 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../cableTerminal.py" line="70"/>
         <location filename="../../cableSupport.py" line="110"/>
+        <location filename="../../cableTerminal.py" line="70"/>
         <source>The name of parent object</source>
         <translation type="unfinished"></translation>
     </message>
@@ -423,15 +423,15 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../archCableConnector.py" line="406"/>
-        <location filename="../../archCableConduit.py" line="473"/>
         <location filename="../../archCableBaseElement.py" line="767"/>
-        <location filename="../../cableSupport.py" line="44"/>
-        <location filename="../../cableSupport.py" line="63"/>
+        <location filename="../../archCableBox.py" line="624"/>
+        <location filename="../../archCableConduit.py" line="473"/>
+        <location filename="../../archCableConnector.py" line="406"/>
         <location filename="../../archCableLightPoint.py" line="141"/>
         <location filename="../../archCable.py" line="1009"/>
-        <location filename="../../archCableBox.py" line="624"/>
         <location filename="../../archElectricalDevice.py" line="219"/>
+        <location filename="../../cableSupport.py" line="44"/>
+        <location filename="../../cableSupport.py" line="63"/>
         <source>No active document. Aborting</source>
         <translation type="unfinished"></translation>
     </message>
@@ -565,8 +565,8 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../cablesCommands.py" line="278"/>
         <location filename="../../archCable.py" line="1019"/>
+        <location filename="../../cablesCommands.py" line="278"/>
         <source>Cable</source>
         <translation type="unfinished"></translation>
     </message>
