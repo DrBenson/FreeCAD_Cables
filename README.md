@@ -1,5 +1,7 @@
 # FreeCAD Cables Workbench
 
+Current version 0.3.2
+
 Electric cables drawing tools workbench for [FreeCAD](https://freecad.org)
 
 ![Cable](doc/cable.png) ![Box](doc/box.png)
